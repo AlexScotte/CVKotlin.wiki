@@ -2,6 +2,7 @@ Welcome to the CVKotlin wiki! Here you will find explaination of how the applica
 
 # Data Model
 
+- Firebase RealmTime Database
 
 
 # Application structure
