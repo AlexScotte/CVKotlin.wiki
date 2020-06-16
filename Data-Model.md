@@ -1,11 +1,10 @@
-Les données sont stockées dans une Firebase RealTime Database et sont présentées et disponibles sous le format JSON.
+Data is stored in a Firebase RealTime Database and is presented and available in JSON format.
 
-Au démarrage, l'application regarde si il existe déjà une base de données locale correspondante à l'application, 
-- Si elle est inexistante, l'application va récupérer les données distantes grâce à librairie de Firebase. Après avoir récupéré ces données, elle va créer une base de donnée locale grâce à Realm pour pouvoir utiliser l'application hors ligne.
-- Si une base de données locale existe déjà, l'application va comparer les versions, si la version distante est plus récente que la version locale, alors la base de données locale est supprimée puis recrée avec les données à jour.
+At startup, the application checks if there is already a local database corresponding to the application,
+- If it does not exist, the application will recover the remote data thanks to the Firebase library. After recovering this data, it will create a local database using Realm to be able to use the application offline.
+- If a local database already exists, the application will compare the versions, if the remote version is newer than the local version, then the local database is deleted then recreated with the updated data.
 
-L'application est utilisable hors connexion si elle contient des données locales. Au démarrage l'application teste si l'appareil est connecté à internet
-- Si il est connecté, l'application va exécuter les instructions ci dessus.
-- Si il n'est pas connecté et qu'il n'existe pas de données locales, un message indique à l'utilisateur de redémarrer l'application après s'être connecté à internet
-- Si il n'est pas connecté mais qu'il existe des données locales, un message avertit l'utilisateur que les données présentes ne sont peut être pas à jour.
-
+The application can be used offline if it contains local data. At startup the application tests if the device is connected to the internet:
+- If it is connected, the application will execute the instructions above.
+- If it is not connected and there is no local data, a message tells the user to restart the application after having connected to the internet
+- If it is not connected but there is local data, a message warns the user that the data present may not be up to date.
