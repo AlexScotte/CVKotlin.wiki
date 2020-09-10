@@ -6,3 +6,5 @@ Welcome to the CVKotlin wiki! Here you will find explaination of how the applica
 
 
 # Application structure
+
+- [Application structure](https://github.com/AlexScotte/CVKotlin/wiki/Application-structure)
