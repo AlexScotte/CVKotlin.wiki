@@ -1,4 +1,4 @@
-L'application est composée d'un bandeau de navigation en bas permettant de naviguer vers 4 fragments:
+The application is composed of a bottom navigation bar which allow you to navigate to 4 android fragments:
 -
 -
 -
