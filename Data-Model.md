@@ -1,4 +1,5 @@
-Data is stored in a Firebase RealTime Database and is presented and available in JSON format.
+Data stocked in azure are in JSON format.
+Data can be retrieved through a web API developed in [this project](https://github.com/AlexScotte/CV-ASP-Core/wiki/Web-API).
 
 At startup, the application checks if there is already a local database corresponding to the application,
 - If it does not exist, the application will recover the remote data thanks to the Firebase library. After recovering this data, it will create a local database using Realm to be able to use the application offline.
